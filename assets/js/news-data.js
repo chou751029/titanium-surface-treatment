@@ -4,6 +4,74 @@
 //   python3 scripts/sync_notion.py
 window.NEWS_DATA = [
   {
+    "id": "4317557fa27981409493cdc4e9b34144",
+    "title": "超疏水遮罩實現 3D 列印 PLA／鐵複材選擇性化學鍍銅",
+    "date": "2026-12-09",
+    "region": "",
+    "tags": [
+      "coating",
+      "奈米技術與表面處理",
+      "工業應用"
+    ],
+    "image": "assets/images/synced/4317557fa27981409493cdc4e9b34144.jpg",
+    "sourceUrl": "https://bioengineer.org/superhydrophobic-masking-enables-direct-selective-copper-plating-on-3d-printed-iron-composites/",
+    "summary": "研究以超疏水遮罩控制 3D 列印 PLA／鐵複材的化學鍍銅區域，展示免傳統 Pd／Sn 活化的局部金屬化方法。\n\n製程與成果\n\n先以 800 號砂紙研磨及鹼蝕刻，使內嵌鐵粒子露出，作為銅成核位置。\n\n以 OTS／SiO₂ 遮罩保護不需鍍覆區域，接觸角達 167 ± 5°。\n\n在研究條件下，鍍覆 3 小時的表面形貌最均勻；導電率由約 1.2 × 10⁻¹⁵ 提升至 1.5 × 10³ S/m。\n\n技術意義與限制\n\n此概念驗證結合列印形狀自由度與選擇性金屬化。膜厚、附著力、圖案精度、片電阻及電磁屏蔽效能仍待量測，尚不能視為量產驗證。\n\n分類說明\n\n沿用「coating」「奈米技術與表面處理」及「工業應用」。製程實為無電解化學鍍銅，未歸入電鍍或化學鍍鎳；國家未確認，暫留空。\n\n來源\n\n原新聞：Bioengineer.org；發布：2026-11-12\n\n原始論文：Journal of Materials Science；發布：2026-11-10\n\n本頁為中文重點歸納，非全文轉載。",
+    "content": [
+      {
+        "type": "p",
+        "text": "研究以超疏水遮罩控制 3D 列印 PLA／鐵複材的化學鍍銅區域，展示免傳統 Pd／Sn 活化的局部金屬化方法。"
+      },
+      {
+        "type": "h",
+        "text": "製程與成果"
+      },
+      {
+        "type": "bulleted_list_item",
+        "text": "先以 800 號砂紙研磨及鹼蝕刻，使內嵌鐵粒子露出，作為銅成核位置。"
+      },
+      {
+        "type": "bulleted_list_item",
+        "text": "以 OTS／SiO₂ 遮罩保護不需鍍覆區域，接觸角達 167 ± 5°。"
+      },
+      {
+        "type": "bulleted_list_item",
+        "text": "在研究條件下，鍍覆 3 小時的表面形貌最均勻；導電率由約 1.2 × 10⁻¹⁵ 提升至 1.5 × 10³ S/m。"
+      },
+      {
+        "type": "h",
+        "text": "技術意義與限制"
+      },
+      {
+        "type": "p",
+        "text": "此概念驗證結合列印形狀自由度與選擇性金屬化。膜厚、附著力、圖案精度、片電阻及電磁屏蔽效能仍待量測，尚不能視為量產驗證。"
+      },
+      {
+        "type": "h",
+        "text": "分類說明"
+      },
+      {
+        "type": "p",
+        "text": "沿用「coating」「奈米技術與表面處理」及「工業應用」。製程實為無電解化學鍍銅，未歸入電鍍或化學鍍鎳；國家未確認，暫留空。"
+      },
+      {
+        "type": "h",
+        "text": "來源"
+      },
+      {
+        "type": "bulleted_list_item",
+        "text": "原新聞：Bioengineer.org；發布：2026-11-12"
+      },
+      {
+        "type": "bulleted_list_item",
+        "text": "原始論文：Journal of Materials Science；發布：2026-11-10"
+      },
+      {
+        "type": "bulleted_list_item",
+        "text": "本頁為中文重點歸納，非全文轉載。"
+      }
+    ]
+  },
+  {
     "id": "41c7557fa27980abbae3f3b73c6b2d9f",
     "title": "優美科在歐洲推出用於高頻和超細線應用的無鎳IGEPIG技術",
     "date": "2026-11-18",
