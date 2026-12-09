@@ -6,7 +6,7 @@
   <atom:link href="https://chou751029.github.io/titanium-surface-treatment/feed.xml" rel="self" type="application/rss+xml" />
   <description>彙整金屬表面處理與鈦產業的最新新聞、技術趨勢與案例分析。</description>
   <language>zh-Hant</language>
-  <lastBuildDate>Wed, 09 Dec 2026 08:30:29 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 09 Dec 2026 09:04:01 +0000</lastBuildDate>
   <item>
     <title>超疏水遮罩實現 3D 列印 PLA／鐵複材選擇性化學鍍銅</title>
     <link>https://chou751029.github.io/titanium-surface-treatment/article.html?id=4317557fa27981409493cdc4e9b34144</link>
@@ -15,7 +15,7 @@
     <category>coating</category>
     <category>奈米技術與表面處理</category>
     <category>工業應用</category>
-    <description>研究以超疏水遮罩控制 3D 列印 PLA／鐵複材的化學鍍銅區域，展示免傳統 Pd／Sn 活化的局部金屬化方法。 製程與成果 先以 800 號砂紙研磨及鹼蝕刻，使內嵌鐵粒子露出，作為銅成核位置。 以 OTS／SiO₂ 遮罩保護不需鍍覆區域，接觸角達 167 ± 5°。 在研究條件下，鍍覆 3 小時的表面形貌最均勻；導電率由約 1.2 × 10⁻¹⁵ 提升至 1.5 × 10³ S/m。 技術意義與限制 此概念驗證結合列印形狀自由度與選擇性金屬化。膜厚、附著力、圖案精度、片電阻及電磁屏蔽效能仍待量測，尚不能視為量產驗證。 分類說明 沿用「coating」「奈米技術與表面處理」及「工業應用」。製程實…</description>
+    <description>在發表於《材料科學期刊》的一項概念驗證研究中，研究人員展示了一種在三維印刷的聚乳酸/鐵複合材料上進行直接且空間選擇性的化學鍍銅策略。此方法利用市售的金屬填充聚乳酸長絲，在保留增材製造固有幾何設計自由度的同時，引入功能性金屬表面特性。 為了製備用於電鍍的列印複合材料表面，研究人員開發了一種活化工藝，該工藝結合了800目機械研磨和鹼性蝕刻。這種機械和化學處理使先前包裹在列印聚合物基體內部的鐵顆粒暴露出來，並到達零件表面。 裸露的金屬鐵顆粒被認為可作為固有催化位點，促進沉積過程中銅的直接成核。利用這些裸露的顆粒，該實驗方法成功地繞過了傳統的、多步驟的貴金屬活化工藝，例如傳統的鈀和錫敏化浴。 透過在列…</description>
   </item>
   <item>
     <title>全球鈦金屬粉末市場2033年預估達9.009億美元</title>
