@@ -6,7 +6,98 @@
   <atom:link href="https://chou751029.github.io/titanium-surface-treatment/feed.xml" rel="self" type="application/rss+xml" />
   <description>彙整金屬表面處理與鈦產業的最新新聞、技術趨勢與案例分析。</description>
   <language>zh-Hant</language>
-  <lastBuildDate>Wed, 09 Dec 2026 09:04:01 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 09 Dec 2026 09:19:42 +0000</lastBuildDate>
+  <item>
+    <title>HANTENCNC SEAGULL3：500W 氣冷式脈衝雷射清洗設備</title>
+    <link>https://chou751029.github.io/titanium-surface-treatment/article.html?id=4317557fa27981109ad0c3f3841240af</link>
+    <guid isPermaLink="false">4317557fa27981109ad0c3f3841240af</guid>
+    <pubDate>Wed, 09 Dec 2026 00:00:00 +0800</pubDate>
+    <category>雷射</category>
+    <category>工業應用</category>
+    <description>SEAGULL3 以 500W 脈衝雷射搭配手持清洗頭與輪式機櫃，定位於工業除鏽、舊漆移除及塗裝前表面清理。 設備與操作 採氣冷設計，無需獨立冷卻水迴路。手持頭重量低於 1.5 kg，整機約 50 kg；可由機櫃顯示介面或清洗頭控制調整設定。適合在可安全接近的固定大型工件、角落或局部修補區作業，但搬運仍受地面與場地條件限制。 用途與效能 可移除適用鋼材上的鏽蝕、局部舊漆與覆層，不必將整件全面脫漆。報導亦提及部分金屬、石材、磚及混凝土的塗鴉移除，並強調不是所有表面都適用。 廠商宣稱，移除厚度 20 μm 的鏽或漆層，最高可達 15 m²/h。此數據具特定條件，實際速率取決於覆層種類／厚度、基材、…</description>
+  </item>
+  <item>
+    <title>JIT Industries 收購 Precision Plating，擴大工業硬鉻與液壓修復能力</title>
+    <link>https://chou751029.github.io/titanium-surface-treatment/article.html?id=4317557fa2798150b2c8d5c5fd6c5ca4</link>
+    <guid isPermaLink="false">4317557fa2798150b2c8d5c5fd6c5ca4</guid>
+    <pubDate>Wed, 09 Dec 2026 00:00:00 +0800</pubDate>
+    <category>美國</category>
+    <category>電鍍</category>
+    <category>工業應用</category>
+    <description>JIT Industries 將阿拉巴馬州 Birmingham 的 Precision Plating 納入體系，結合工業硬鉻、機械加工與流體動力修復服務。 廠商與整合內容 Precision Plating 成立於 1986 年，現以 JIT Plating LLC、DBA Precision Plating 營運。公司官網確認 2026 年由總部位於 Hartselle 的 JIT Industries 收購。 服務包含工業硬鉻、機加工、研磨、液壓桿修復、工業輥修復及表面翻修；對象為液壓桿、軸、輥及大型工業零件。官網列最大長度 23 英尺（約 7.0 m）、最大直徑 28 英吋（約 71…</description>
+  </item>
+  <item>
+    <title>KIMOTO 低反射黑色塗層延伸至立體光學部件</title>
+    <link>https://chou751029.github.io/titanium-surface-treatment/article.html?id=4317557fa279815db4eed47820511519</link>
+    <guid isPermaLink="false">4317557fa279815db4eed47820511519</guid>
+    <pubDate>Wed, 09 Dec 2026 00:00:00 +0800</pubDate>
+    <category>日本</category>
+    <category>coating</category>
+    <category>汽車業/電動車</category>
+    <category>光電子</category>
+    <category>塗料配方</category>
+    <description>KIMOTO 將功能性薄膜的配方、分散與塗佈經驗延伸至樹脂、玻璃及金屬部件，針對複雜形狀直接賦予低反射與遮光功能。 開發背景與試作 ADAS 車載相機、手機及工業相機需要抑制雜散反射。公司依客戶部件的材質、形狀及設備調整液體配方和塗工條件；立體部件試作的黑色外觀與膜厚均勻性獲良好評價，但未公開該試件的量化反射率或量產驗證。 兩類光學液體 超低反射塗料：黑色雙液硬化型，強調低反射、低明度、低光澤。550 nm 測試樣品最低反射率 0.09%；880、940 nm 近紅外亦呈低反射。上述是實測樣品數據，非保證值，也不可直接套用至此次立體試件。 內面反射防止液：用於透鏡、稜鏡等光學件，按基材折射率設…</description>
+  </item>
+  <item>
+    <title>雷射直接包覆金屬帶材：縮短厚金屬覆層加工時間</title>
+    <link>https://chou751029.github.io/titanium-surface-treatment/article.html?id=4317557fa2798197b99fe1d08c0a5357</link>
+    <guid isPermaLink="false">4317557fa2798197b99fe1d08c0a5357</guid>
+    <pubDate>Wed, 09 Dec 2026 00:00:00 +0800</pubDate>
+    <category>德國</category>
+    <category>雷射</category>
+    <category>coating</category>
+    <category>工業應用</category>
+    <description>Fraunhofer IWS 的 Laser Direct Plating，以金屬帶材螺旋纏繞旋轉對稱工件，配合局部雷射加熱與成形力形成冶金接合。 技術原理與差異 金屬帶以固定速度送進，雷射短暫加熱接觸區，熱與壓力使界面氧化層破裂，新鮮金屬面接合。基材保持固態，覆材大部分亦維持固相；與持續熔化供料的雷射熔覆不同。表面接近軋製質感，可減少車削、研磨及拋光。 製程數據與適用範圍 帶材速度為每分鐘數公尺量級，供料／沉積能力可達每小時三位數公斤量級。 單層典型厚度約 1–3 mm，多層可累積至數公分；螺旋接縫以後續接合步驟封合。 官方工業案例中，液壓缸覆層時間由約 20 小時降至約 6 小時；特定配置…</description>
+  </item>
+  <item>
+    <title>AIST／DOWA 下向式真空蒸鍍源：粉體鍍鋅成膜效率提升逾百倍</title>
+    <link>https://chou751029.github.io/titanium-surface-treatment/article.html?id=4317557fa27981dfa317ed578b4de8f4</link>
+    <guid isPermaLink="false">4317557fa27981dfa317ed578b4de8f4</guid>
+    <pubDate>Wed, 09 Dec 2026 00:00:00 +0800</pubDate>
+    <category>日本</category>
+    <category>真空鍍</category>
+    <category>coating</category>
+    <category>工業應用</category>
+    <category>電子零組件</category>
+    <category>能源產業</category>
+    <description>AIST 與 DOWA 開發可保持熔融金屬、同時向下供應蒸氣的 Depodown 蒸鍍源，解決粉體容器需從上方接受鍍材、傳統蒸鍍卻向上供氣的配置限制。 裝置與製程 圓頂坩堝的高溫內壁使金屬蒸氣轉向，由底部開口向下噴出。下方圓盤容器旋轉並以治具攪拌，持續改變粒子位置與朝向，減少粒子互相遮蔽。 氧化鋁鍍鋅試驗 SEM 與 EDS 確認鋅分布於粒子外周。 與濺鍍比較及解讀 蒸鍍／濺鍍穩態功率約 680／780 W；鋅附著速率為 14.8／0.15 g/h，單位電能附著量為 2.18×10⁻²／1.93×10⁻⁴ g/Wh。濺鍍 0.15 g/h 係將實測 0.0376 g/h 乘以四，補償容器尺寸與…</description>
+  </item>
+  <item>
+    <title>EHLA＋同步滾壓修復高強度起落架：LEGATO 整合補材與檢測</title>
+    <link>https://chou751029.github.io/titanium-surface-treatment/article.html?id=4317557fa27981e38cbfd328a5cf1682</link>
+    <guid isPermaLink="false">4317557fa27981e38cbfd328a5cf1682</guid>
+    <pubDate>Wed, 09 Dec 2026 00:00:00 +0800</pubDate>
+    <category>德國</category>
+    <category>雷射</category>
+    <category>coating</category>
+    <category>航太產業</category>
+    <category>工業應用</category>
+    <description>Fraunhofer ILT 在 LEGATO 計畫中開發起落架修復鏈，將 EHLA 高速雷射補材、同步滾壓及非破壞檢測結合，處理磨耗與腐蝕造成的材料流失。 背景與材料 起落架軸、活塞及銷承受反覆載荷及環境侵蝕。傳統硬鉻提供表面保護，卻不能單靠保護層解決缺料；一般焊接的熱影響又可能損害高強度鋼。研究以低熱輸入 EHLA 局部重建材料，測試包含 300M 同材修復、EHLA 專用馬氏體不鏽鋼防蝕層及 15-5PH。 SCaRB 同步塗覆與滾壓 雷射沉積後，滾壓工具以設定間距緊接加工仍溫熱的覆層，利用餘熱塑性變形，減少再次裝夾。雷射／粉末參數、工具間距、滾壓力、滾輪半徑與硬度，影響表面平滑度、近表…</description>
+  </item>
+  <item>
+    <title>添加矽調控 PVD 氮化物奈米複合鍍層：兼顧硬度、耐磨與高溫防護</title>
+    <link>https://chou751029.github.io/titanium-surface-treatment/article.html?id=4317557fa27981eca46cf9552418863b</link>
+    <guid isPermaLink="false">4317557fa27981eca46cf9552418863b</guid>
+    <pubDate>Wed, 09 Dec 2026 00:00:00 +0800</pubDate>
+    <category>真空鍍</category>
+    <category>coating</category>
+    <category>奈米技術與表面處理</category>
+    <category>工業應用</category>
+    <category>航太產業</category>
+    <category>海洋</category>
+    <description>本篇為 MeSiN 鍍層的文獻綜述，整理矽含量、沉積方式與微結構如何共同影響機械及防護性能，並非單一新產品測試。 材料與沉積方法 TiN、CrN 等傳統氮化物的柱狀晶界可能成為腐蝕介質滲入通道，高硬度伴隨的脆性也限制重載應用。添加矽可改變晶粒與界面結構。文獻比較電弧離子鍍與磁控濺鍍：前者離化率與沉積速度高，但熔滴可能提高粗糙度；後者有利於平滑表面與成分控制，仍須權衡沉積效率。 矽含量與性能 低矽：形成固溶體、晶格畸變與晶粒細化。 適中矽：奈米晶 MeN 嵌於非晶 SiNₓ，抑制柱狀生長及介質擴散；綜述歸納的代表性硬度約 20–40 GPa、抗氧化溫度約 900–1000°C。 過量矽：非晶比例…</description>
+  </item>
+  <item>
+    <title>SCM DMC 表面精加工 AI 製程配置器獲 SMAU 創新獎</title>
+    <link>https://chou751029.github.io/titanium-surface-treatment/article.html?id=4317557fa27981f9be87c6401936e552</link>
+    <guid isPermaLink="false">4317557fa27981f9be87c6401936e552</guid>
+    <pubDate>Wed, 09 Dec 2026 00:00:00 +0800</pubDate>
+    <category>義大利</category>
+    <category>機械拋光 Mechanical Polishing</category>
+    <category>工業應用</category>
+    <category>自動化</category>
+    <description>SCM 將多年砂磨、定厚與去毛邊試驗資料轉為專有演算法，建立 DMC 木材及金屬加工設備的 AI 製程配置器，於米蘭 SMAU 獲創新獎。 要解決的問題與資料基礎 工廠缺乏專門技術人員，而表面精加工需要同時選擇速度、壓力、材料與磨料負載。系統結合 DMC 自 1956 年累積的經驗及實驗室定性、定量測試，將知識轉為供即時操作參考的數位助理；功能重點是設備配置與參數選擇。 使用情境與效益 操作端：協助設定加工參數，減少試調與對個人經驗的依賴。 業務端：在報價階段選擇機器配置，估算時間、成本及產能。 服務端：可延伸後續軟體更新服務。 主辦單位公告表示，在所考量應用中，預估可節省最多約 20% 時間…</description>
+  </item>
   <item>
     <title>超疏水遮罩實現 3D 列印 PLA／鐵複材選擇性化學鍍銅</title>
     <link>https://chou751029.github.io/titanium-surface-treatment/article.html?id=4317557fa27981409493cdc4e9b34144</link>
@@ -336,96 +427,6 @@
     <category>美國</category>
     <category>電鍍</category>
     <description>Accu-Labs 概述了低成本的鹼度、油負荷和表面張力測試，使商店能夠以基於狀態的維護來取代固定的清潔計劃。 本次演講將探討一系列簡單有效的分析技術，這些技術無需昂貴的儀器設備，即可幫助使用者即時監測和優化清洗機的性能。透過應用這些方法，塗裝人員可以延長清洗液的使用壽命，降低廢液處理成本，減少補料和營運費用，並在缺陷出現之前就加以預防。讀者將獲得在車間實施這些技術的實用技巧，從而在無需資本投入的情況下，確保產品品質穩定並顯著節省成本。 案例導入成效（高產量貴金屬電鍍廠）： • 化學品藥劑支出降低 38%。 • 廢水與廢液處理成本降低 27%。 • 顯著減少鍍層附著力失效，消除非預期停機並提高…</description>
-  </item>
-  <item>
-    <title>即使水流穿過，3D列印的鈦晶格也能漂浮在水面上。</title>
-    <link>https://chou751029.github.io/titanium-surface-treatment/article.html?id=3d57557fa27980a3baf5e7b6580883aa</link>
-    <guid isPermaLink="false">3d57557fa27980a3baf5e7b6580883aa</guid>
-    <pubDate>Tue, 08 Sep 2026 00:00:00 +0800</pubDate>
-    <category>澳洲</category>
-    <category>3D print</category>
-    <category>鈦合金</category>
-    <category>海洋應用</category>
-    <category>晶格結構</category>
-    <description>2026年9月，以皇家墨爾本理工大學增材製造中心為核心的國際研究團隊在《先進材料》（Advanced Materials ）期刊上發表了一項設計方案，克服了上述限制。這種複合材料僅以閉孔聚氨酯泡棉填充空心鈦合金支柱的內部，而晶格的外部空間則保持開放，海水可以自由流過。論文題為《突破水面：浮力金屬-聚合物開孔混合晶格超材料》（DOI：10.1002/adma.74641）。研究團隊將此成果視為浮力金屬混合開孔晶格超材料的示範。 如圖所示，在低密度範圍內，鈦-聚氨酯複合晶格的單位密度屈服強度明顯優於現有材料。 然而，其10.3 MPa的絕對屈服強度值本身遠小於塊體金屬材料（例如，標準Ti-6Al-…</description>
-  </item>
-  <item>
-    <title>Sheffield titanium plant installs major VAR furnace</title>
-    <link>https://chou751029.github.io/titanium-surface-treatment/article.html?id=3cf7557fa279809ebde1e6bd2e35000a</link>
-    <guid isPermaLink="false">3cf7557fa279809ebde1e6bd2e35000a</guid>
-    <pubDate>Wed, 02 Sep 2026 00:00:00 +0800</pubDate>
-    <category>英國</category>
-    <category>鈦材應用</category>
-    <category>鈦鑄造</category>
-    <category>鈦合金</category>
-    <description>Castings Technology has installed a new vacuum arc remelting furnace at its £18 million Sheffield factory, adding a major piece of production equipment to an expansion designed to increase UK capacity for high-integrity titanium castings. The multi-million-pound furnace has been lifted into position…</description>
-  </item>
-  <item>
-    <title>Makoh公司採用濕式噴砂技術，實現了半導體製造設備的真空幫浦清洗自動化。</title>
-    <link>https://chou751029.github.io/titanium-surface-treatment/article.html?id=3ce7557fa2798029b1ced77802e46e5a</link>
-    <guid isPermaLink="false">3ce7557fa2798029b1ced77802e46e5a</guid>
-    <pubDate>Tue, 01 Sep 2026 00:00:00 +0800</pubDate>
-    <category>日本</category>
-    <category>coating</category>
-    <category>半導體</category>
-    <category>真空幫浦清洗</category>
-    <description>濕式噴砂設備專業製造商 Makoh Co., Ltd.（總部：新潟縣長岡市；社長：淺井義久；以下簡稱“公司”）於 8 月 3 日推出了採用濕式噴砂方法的“SSB-K”清潔設備。 該裝置是為維護目的而開發的，專門用於半導體製造設備中安裝的真空泵的殼體和轉子。 支援人工智慧半導體的真空幫浦維護概念圖。 ■背景 隨著生成式人工智慧的普及，全球對資料中心半導體（例如CPU、GPU和HBM）的需求不斷增長。為此，半導體製造設備的引進也在加速，而真空幫浦的重要性也日益凸顯，它們為薄膜沉積和蝕刻等真空環境下的製造流程提供支援。 真空幫浦會在設備內部產生真空，由於它們也會吸走薄膜沉積材料和蝕刻產物，因此會在設…</description>
-  </item>
-  <item>
-    <title>IperionX公司獲得第二份美國陸軍任務訂單，將加速美國鈦工業規模生產。</title>
-    <link>https://chou751029.github.io/titanium-surface-treatment/article.html?id=3ce7557fa2798010a54efa39e2cdf26e</link>
-    <guid isPermaLink="false">3ce7557fa2798010a54efa39e2cdf26e</guid>
-    <pubDate>Tue, 01 Sep 2026 00:00:00 +0800</pubDate>
-    <category>美國</category>
-    <category>整體市場</category>
-    <category>鈦材應用</category>
-    <category>鈦粉</category>
-    <category>3D print</category>
-    <category>鈦氫</category>
-    <category>廢鈦回收</category>
-    <category>HSPT Hydrogen Sintering and Phase Transformation氫燒結與相變技術</category>
-    <category>HAMR(氫輔助熱燒結與相變技術)</category>
-    <description>美國陸軍已根據小型企業創新研究（SBIR）第三階段無限期交付、無限量（IDIQ）合約，用於國防第 2 號國防任務的第 2 號國產軟件（IDIQ）合約。 IperionX 的 SBIR 第三階段無限期交付/無限期數量 (IDIQ) 合約允許符合條件的美國政府機構下達總額上限為 9900 萬美元的專案特定訂單（詳情請參閱 2025 年 6 月 5 日發布的新聞稿「IperionX 獲得美國國防部 SBIR 合約，金額高達 9900 萬美元）。任務訂單 1 和 2 的總金額約為 1,980 萬美元，IDIQ 合約上限下剩餘 7,920 萬美元。 任務訂單 W911QX26FA097 為固定價格合同，…</description>
-  </item>
-  <item>
-    <title>Ultrafast Laser Thins Gold to Strengthen Flip-Chip Solder Joints</title>
-    <link>https://chou751029.github.io/titanium-surface-treatment/article.html?id=3cc7557fa27980dab2cac2a542c2d113</link>
-    <guid isPermaLink="false">3cc7557fa27980dab2cac2a542c2d113</guid>
-    <pubDate>Sun, 30 Aug 2026 00:00:00 +0800</pubDate>
-    <category>中國</category>
-    <description></description>
-  </item>
-  <item>
-    <title>3D列印鈦植入物與骨骼的剛度精準匹配</title>
-    <link>https://chou751029.github.io/titanium-surface-treatment/article.html?id=3ca7557fa279809283ded3faf604bf97</link>
-    <guid isPermaLink="false">3ca7557fa279809283ded3faf604bf97</guid>
-    <pubDate>Fri, 28 Aug 2026 00:00:00 +0800</pubDate>
-    <category>3D print</category>
-    <category>鈦合金</category>
-    <category>生物醫學</category>
-    <description></description>
-  </item>
-  <item>
-    <title>透過積層製造技術進行成分結構設計，可以製備出可硬化的鈦合金。</title>
-    <link>https://chou751029.github.io/titanium-surface-treatment/article.html?id=3c97557fa2798093b91eda4cb8cd77c9</link>
-    <guid isPermaLink="false">3c97557fa2798093b91eda4cb8cd77c9</guid>
-    <pubDate>Thu, 27 Aug 2026 00:00:00 +0800</pubDate>
-    <category>中國大陸</category>
-    <category>3D print</category>
-    <category>鈦合金</category>
-    <description>鈦合金（Ti合金）通常應變硬化能力有限（通常&lt;250 MPa），這限制了其在要求苛刻的結構應用中的廣泛應用。本研究報告了一種具有超高應變硬化能力的鈦合金，這得益於其獨特的三維成分結構。該結構是透過積層製造（AM）原位合金化技術，使用鉬（Mo）和Ti-6Al-4V（Ti64）粉末的混合物製備而成。具體而言，三維互連的成分波在成型部件中形成了三個不同的微觀結構區域：低鉬區域的α′馬氏體、中鉬區域的亞穩β相和高鉬區域的穩定β相。每個區域分別活化了獨特的變形機制－去孿晶/再孿晶、應力誘導馬氏體相變和多系統滑移－這些機制共同作用，協同增強了應變硬化能力。不同區域間的機械性質差異會產生非均勻的形變誘導應力…</description>
-  </item>
-  <item>
-    <title>2026年氟硼酸鎂生產廠專案報告（DPR）：建造成本、投資、設備、可行性研究及商業計劃</title>
-    <link>https://chou751029.github.io/titanium-surface-treatment/article.html?id=3c87557fa27980e69dbcd64f66ed17c3</link>
-    <guid isPermaLink="false">3c87557fa27980e69dbcd64f66ed17c3</guid>
-    <pubDate>Wed, 26 Aug 2026 00:00:00 +0800</pubDate>
-    <category>日本</category>
-    <category>無機化學</category>
-    <category>半導體</category>
-    <category>航太產業</category>
-    <category>工業應用</category>
-    <description>建立氟硼酸鎂生產廠，意味著投資者將置身於特種無機化學品領域最具技術挑戰性的成長故事的核心。隨著全球精密金屬精加工、電子產品生產和電化學材料研究的蓬勃發展，電鍍產業、金屬表面處理公司、電子產品製造商以及特殊化學品和研究實驗室客戶的需求持續成長。對於正在評估新項目的企業家和製造商而言，了解建立氟硼酸鎂生產廠的全部成本——從土地和耐酸反應器到原材料採購和監管審批——是製定可獲利商業計劃的第一步。 氟硼酸鎂市場的發展主要得益於特種化學品、電子、汽車、航空航太和金屬精加工產業需求的成長。工業表面處理、輕質金屬合金、電子元件和精密工程領域的投資不斷增加，推動了市場的擴張。根據IMARC集團的數據顯示，亞太…</description>
   </item>
 </channel>
 </rss>
