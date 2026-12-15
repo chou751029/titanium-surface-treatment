@@ -4,6 +4,22 @@
 //   python3 scripts/sync_notion.py
 window.TITANIUM_DATA = [
   {
+    "id": "4377557fa27980aba2c1db3f9e8456da",
+    "title": "Croom Medical 和 Quintus 利用 HIP 循環技術對 3D 列印的鈦合金膝關節植入物進行氮化處理",
+    "date": "2026-12-15",
+    "region": "",
+    "tags": [
+      "3D print",
+      "鈦合金",
+      "生物醫學",
+      "熱等靜壓（HIP）"
+    ],
+    "image": "assets/images/synced/4377557fa27980aba2c1db3f9e8456da.jpg",
+    "sourceUrl": "https://kevinchoufind.notion.site/Croom-Medical-Quintus-HIP-3D-4377557fa27980aba2c1db3f9e8456da",
+    "summary": "",
+    "content": []
+  },
+  {
     "id": "eb27557fa2798332975401d1e96c0ab4",
     "title": "全球鈦金屬粉末市場2033年預估達9.009億美元",
     "date": "2026-11-29",
