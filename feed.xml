@@ -6,7 +6,108 @@
   <atom:link href="https://chou751029.github.io/titanium-surface-treatment/feed.xml" rel="self" type="application/rss+xml" />
   <description>彙整金屬表面處理與鈦產業的最新新聞、技術趨勢與案例分析。</description>
   <language>zh-Hant</language>
-  <lastBuildDate>Sat, 19 Dec 2026 04:00:28 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 19 Dec 2026 15:17:01 +0000</lastBuildDate>
+  <item>
+    <title>Ni-P/WS₂複合化學鍍層提升耐蝕及耐磨性能</title>
+    <link>https://chou751029.github.io/titanium-surface-treatment/article.html?id=43b7557fa279810cb883cf52b0e2e5a0</link>
+    <guid isPermaLink="false">43b7557fa279810cb883cf52b0e2e5a0</guid>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 +0800</pubDate>
+    <category>化學鍍鎳</category>
+    <category>coating</category>
+    <category>工業應用</category>
+    <category>海洋</category>
+    <category>電化學</category>
+    <description>研究以高磷化學鎳磷(Ni-P)鍍層共沉積二硫化鎢(WS₂)固態潤滑粒子，探討兼顧腐蝕防護及摩擦性能的複合鍍層。 技術與試驗 研究以Q235A鋼材為基材，調整化學鍍浴中WS₂粒子濃度，比較鍍層厚度、微結構、硬度、電化學腐蝕性及滑動磨耗表現。 2g/L組的粒子分布與結構緻密性較佳，並呈現最高電荷轉移阻抗；4g/L組則在極化測試中呈現最低腐蝕電流密度。 產業意義 可望提供耐蝕與低摩擦需求並存之工業零組件材料設計方向。提高粒子含量可能伴隨硬度下降、表面粗糙度提高及粒子團聚，應綜合各項性能最佳化。 日期與資料限制 新聞發布：2026-11-25。數據為特定實驗條件，非量產件性能保證。研究團隊所屬國家尚未…</description>
+  </item>
+  <item>
+    <title>Taesung取得SOCAMM載板填孔鍍銅設備首張訂單</title>
+    <link>https://chou751029.github.io/titanium-surface-treatment/article.html?id=43b7557fa279811aadf6e699129eba8a</link>
+    <guid isPermaLink="false">43b7557fa279811aadf6e699129eba8a</guid>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 +0800</pubDate>
+    <category>韓國</category>
+    <category>電鍍</category>
+    <category>PCB</category>
+    <category>半導體</category>
+    <category>電化學</category>
+    <description>韓國濕製程設備廠Taesung首度取得Simmtech的SOCAMM載板填孔鍍銅設備訂單，從表面處理前後段設備延伸至精密電鍍設備。 技術與訂單內容 填孔鍍銅(Via-fill Copper Plating)用於將銅填入載板微孔，建立不同導電層之間的電性連接。SOCAMM(Small Outline Compression Attached Memory Module)為高密度記憶體模組應用。 產業意義 AI伺服器與高效能記憶體需求帶動高密度載板製造，精密微孔填銅及濕製程整合為值得追蹤的技術方向。 日期與資料限制 公司於2026-12-11宣布訂單；不代表設備已交付或完成量產驗證。尚未揭露鍍液組…</description>
+  </item>
+  <item>
+    <title>雷射衝擊強化提升Cronidur 30鋼材表面硬度</title>
+    <link>https://chou751029.github.io/titanium-surface-treatment/article.html?id=43b7557fa279812b89c0c71ef27c3a66</link>
+    <guid isPermaLink="false">43b7557fa279812b89c0c71ef27c3a66</guid>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 +0800</pubDate>
+    <category>雷射</category>
+    <category>工業應用</category>
+    <description>研究利用雷射衝擊強化(Laser Shock Peening, LSP)改質高氮鋼Cronidur 30近表面微結構，提高表面硬度及殘留壓縮應力。 技術與試驗 4J條件下，最大殘留壓縮應力約-632MPa、抗拉強度提高16.65%，但同時出現延展性降低及表面粗糙度上升。 產業意義 具高負載軸承、高強度精密工業零組件表面強化之應用潛力。實際應用應考量疲勞性能、表面粗糙度要求與後續精加工。 日期與資料限制 新聞發布：2026-11-27。數據來自受控實驗，不等同於量產或實際使用壽命驗證。研究團隊所屬國家尚未核實。 資料來源 原始新聞或公告 來源管道：Google快訊，2026年11–12月彙整。</description>
+  </item>
+  <item>
+    <title>AlTiSiN鍍層改善積層製造鈦合金高溫潛變性能</title>
+    <link>https://chou751029.github.io/titanium-surface-treatment/article.html?id=43b7557fa279815ca901d3fbfe66871a</link>
+    <guid isPermaLink="false">43b7557fa279815ca901d3fbfe66871a</guid>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 +0800</pubDate>
+    <category>真空鍍</category>
+    <category>coating</category>
+    <category>航太產業</category>
+    <category>工業應用</category>
+    <category>薄膜塗層</category>
+    <category>陶瓷塗層</category>
+    <description>研究在雷射粉床熔融(LPBF)製造的Ti-6Al-4V鈦合金表面沉積AlTiSiN陶瓷薄膜，評估其高溫潛變行為。 技術與試驗 產業意義 對積層製造鈦合金的高溫航太零組件應用具有研究價值，可持續追蹤陶瓷鍍層與基材介面的長期穩定性。 日期與資料限制 新聞發布：2026-11-21。最低潛變速率改善並不等同於所有測試條件下的破裂壽命均提升；尚未證實具備量產資格或實際航太服役性能。研究團隊所屬國家尚未核實。 資料來源 原始新聞或公告 來源管道：Google快訊，2026年11–12月彙整。</description>
+  </item>
+  <item>
+    <title>Talica收購Apex Anodizing，強化精密表面處理與航太服務能力</title>
+    <link>https://chou751029.github.io/titanium-surface-treatment/article.html?id=43b7557fa279817db8a3d118e28d4bfc</link>
+    <guid isPermaLink="false">43b7557fa279817db8a3d118e28d4bfc</guid>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 +0800</pubDate>
+    <category>美國</category>
+    <category>電鍍</category>
+    <category>化學鍍鎳</category>
+    <category>鈍化技術</category>
+    <category>coating</category>
+    <category>航太產業</category>
+    <category>醫療產業</category>
+    <category>工業應用</category>
+    <category>整體產業</category>
+    <description>美國Talica宣布收購Apex Anodizing &amp; Metal Finishing，擴大美國西部精密表面處理服務及高可靠度工業零組件特殊製程能力。 廠商與整合內容 Apex於俄勒岡州Portland及內華達州Sparks設有據點，具Nadcap化學製程及AQS相關認證。 主要技術： 陽極處理、硬質陽極處理及鉻酸鹽化成處理。 鍍鋅、化學鍍鎳及鈍化。 粉體塗裝、液體塗裝及噴砂。 精密遮蔽與雷射標記。 產業意義 此案反映高階表面處理服務商藉由併購整合特殊製程、品質認證及區域服務據點，強化航太、醫療器材及其他高可靠度零組件供應能力。 日期與資料限制 公告日期：2026-12-02。公告未揭露交易…</description>
+  </item>
+  <item>
+    <title>Pratt &amp; Whitney投資1,250萬美元建置波蘭航太電鍍產線</title>
+    <link>https://chou751029.github.io/titanium-surface-treatment/article.html?id=43b7557fa27981918211fff44bc67455</link>
+    <guid isPermaLink="false">43b7557fa27981918211fff44bc67455</guid>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 +0800</pubDate>
+    <category>歐洲</category>
+    <category>電鍍</category>
+    <category>航太產業</category>
+    <category>整體產業</category>
+    <description>Pratt &amp; Whitney於波蘭Kalisz工廠啟用新電鍍設施，投資金額為1,250萬美元，強化航太引擎精密零組件之表面處理與防蝕製程能力。 產線與計畫 新設施於波蘭Kalisz廠建置，服務航太引擎精密部件之電鍍需求。計畫亦獲波蘭GEKON環境創新計畫支持，並有學研機構參與相關研發。 產業意義 國際航太零組件製造商持續強化高可靠度特殊製程的供應能力。對台灣相關業者而言，航太特殊製程認證、精密電鍍品質管理及環境友善製程值得持續關注。 日期與資料限制 新設施啟用：2026-11-27。實際廠址為波蘭，資料庫國家欄以既有「歐洲」分類。現有報導未公開完整鍍液配方、產能或良率數據。 資料來源 原始新…</description>
+  </item>
+  <item>
+    <title>明志科大開發氧化石墨烯海綿，同步去除電鍍廢水重金屬及有機污染物</title>
+    <link>https://chou751029.github.io/titanium-surface-treatment/article.html?id=43b7557fa27981bfb399d06418eb002e</link>
+    <guid isPermaLink="false">43b7557fa27981bfb399d06418eb002e</guid>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 +0800</pubDate>
+    <category>台灣</category>
+    <category>廢水處理</category>
+    <category>奈米技術與表面處理</category>
+    <category>工業應用</category>
+    <category>環保</category>
+    <category>電化學</category>
+    <description>明志科技大學與國內外團隊共同開發具重金屬吸附及有機污染物降解雙重功能的氧化石墨烯海綿，並以實際電鍍廢水驗證。 技術原理 研究以三聚氰胺海綿為多孔基材，覆以氧化石墨烯(Graphene Oxide, GO)，並導入乙二胺(EDA)官能基。胺基可與多種金屬離子形成錯合物；捕獲的金屬(尤其是銅)可促進活性氧物種形成，進一步降解有機污染物。 技術成果 在實驗染料溶液中，載銅海綿的亞甲基藍降解率達94%。 可結合銅、鎳、鋅、鉛等金屬離子。 實際電鍍廢水試驗顯示可去除有害金屬並降低化學需氧量(COD)。 產業意義 可望整合電鍍廢水的重金屬及有機污染物處理，降低多段處理流程的複雜度。後續應評估吸附容量、材料…</description>
+  </item>
+  <item>
+    <title>NEX Advanced Materials開發無膠式低介電FCCL金屬化製程</title>
+    <link>https://chou751029.github.io/titanium-surface-treatment/article.html?id=43b7557fa27981c4ae9bd5ef23b0ad43</link>
+    <guid isPermaLink="false">43b7557fa27981c4ae9bd5ef23b0ad43</guid>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 +0800</pubDate>
+    <category>韓國</category>
+    <category>真空鍍</category>
+    <category>電鍍</category>
+    <category>低介電常數</category>
+    <category>PCB</category>
+    <category>電子零組件</category>
+    <category>汽車業/電動車</category>
+    <category>薄膜塗層</category>
+    <description>韓國NEX Advanced Materials以離子束表面改質、真空濺鍍及電鍍整合技術，在低介電高分子薄膜表面直接形成銅層，開發無膠式軟性銅箔基板(FCCL)。 技術與製程 以PPS、MPI、LCP等低介電高分子薄膜為基材。 透過離子束進行表面改質，改善金屬與薄膜的介面附著。 真空濺鍍形成奈米級介面層及銅種子層。 透過電鍍增厚至所需銅層厚度。 公司規劃結合捲對捲(Roll-to-Roll, R2R)製程，朝大面積連續製造發展。 產業意義 低介電FCCL可望支援AI伺服器、5G/6G通訊、車用電子及高頻訊號傳輸需求。直接金屬化整合技術值得作為真空鍍與濕式電鍍跨製程整合案例追蹤。 日期與資料限制…</description>
+  </item>
   <item>
     <title>Croom Medical 和 Quintus 利用 HIP 循環技術對 3D 列印的鈦合金膝關節植入物進行氮化處理</title>
     <link>https://chou751029.github.io/titanium-surface-treatment/article.html?id=4377557fa27980aba2c1db3f9e8456da</link>
@@ -347,88 +448,6 @@
     <category>鈦金屬塗層</category>
     <category>定向能量沉積 (DED)</category>
     <description>【SMM鈦閃擊】根據ADS Advance報道，英國航空航太公司Skyrora已完成其3.5kN低軌道發動機的六次熱點火試驗，試驗前後的X射線檢測均證實發動機未受損。該引擎的部分部件採用自主研發的混合DED 3D列印機製造，透過沉積鈦塗層而非鎳基合金，實現了約44%的減重。此舉驗證了鈦塗層零件在實際熱循環中的結構可靠性，並表明增材製造正在推動航空航太領域鈦材料形態和含量結構的革新。預計商業航空航太將成為鈦需求成長最快的領域之一。</description>
-  </item>
-  <item>
-    <title>World Oxalic Acid Powder Market 2026 Analysis and Forecast to 2035 受電子垃圾回收需求推動，草酸粉市場將加速成長，預計2035年將達到成長水準</title>
-    <link>https://chou751029.github.io/titanium-surface-treatment/article.html?id=3db7557fa279801fac7bcaf3ca92b53d</link>
-    <guid isPermaLink="false">3db7557fa279801fac7bcaf3ca92b53d</guid>
-    <pubDate>Mon, 14 Sep 2026 00:00:00 +0800</pubDate>
-    <category>半導體</category>
-    <category>電子零組件</category>
-    <category>表面清洗</category>
-    <description>根據 IndexBox 最新發布的全球草酸粉市場報告，到 2026 年，該市場將擁有更廣泛的需求基本面、更規範的採購行為以及更區域多元化的供應結構。 全球草酸粉市場正進入需求加速成長階段，預計2035年，其消費量將以每年5-7%的速度成長。 這項前景主要基於兩大結構性轉變：一是電子垃圾回收基礎設施的快速擴張，草酸粉在其中被用作貴金屬和稀土金屬回收的選擇性浸出劑；二是半導體和精密製造清洗應用領域對純度要求的不斷提高。中國仍然是主要的供應來源，約佔全球產能的60-70%，這不僅帶來了成本效益，也帶來了供應鏈的脆弱性。 隨著歐洲和北美環境法規日益嚴格，草酸粉末因其可生物降解和排放毒性較低，在金屬處理…</description>
-  </item>
-  <item>
-    <title>使用壽命翻倍…日東電工推出新型高抗污染RO膜</title>
-    <link>https://chou751029.github.io/titanium-surface-treatment/article.html?id=3db7557fa27980e489cddb78ed268e7c</link>
-    <guid isPermaLink="false">3db7557fa27980e489cddb78ed268e7c</guid>
-    <pubDate>Mon, 14 Sep 2026 00:00:00 +0800</pubDate>
-    <category>日本</category>
-    <category>廢水處理</category>
-    <category>半導體</category>
-    <description>日東電工推出了一款用於廢水處理的逆滲透（RO）薄膜（如圖），該薄膜具有更強的抗污染能力。它專為處理難以處理和再利用的廢水而設計，例如半導體工廠和其他製造場所產生的廢水。憑藉其獨特的表面塗層技術和優化的流路結構，該膜能夠抑制有機物和細小顆粒物在膜上的附著，從而避免處理性能下降，並減少膜的清洗頻率。與傳統產品相比，該膜的使用壽命大約延長了一倍。該公司表示，這將有助於降低工廠的維護負擔和營運成本。 逆滲透膜作為分離膜，廣泛應用於工業用水生產、廢水處理和廢水回用等領域，用於去除水中的雜質。近年來，全球對高效利用水資源和減少環境影響的需求日益增長，導致工廠廢水回用需求不斷擴大。 另一方面，半導體製造流程…</description>
-  </item>
-  <item>
-    <title>PTC工業公司：Aerolloy獲得空中巴士鈦鑄件合約</title>
-    <link>https://chou751029.github.io/titanium-surface-treatment/article.html?id=3d97557fa27980c4b70ef4de9b0678ce</link>
-    <guid isPermaLink="false">3d97557fa27980c4b70ef4de9b0678ce</guid>
-    <pubDate>Sat, 12 Sep 2026 00:00:00 +0800</pubDate>
-    <category>印度</category>
-    <category>航太應用</category>
-    <category>鈦材應用</category>
-    <category>鈦鑄造</category>
-    <description>印度PTC工業有限公司正進一步鞏固其在國際航空航太領域的地位。根據ET Manufacturing報道，其全資子公司Aerolloy Technologies Limited已與空中巴士公司簽署合同，負責為A320neo、A330neo和A350飛機項目開發、認證並供應鈦鑄件。 該協議初期涵蓋相關零件的研發、認證和產業化。一旦空中巴士設定的認證里程碑順利達成，Aerelloy預計將開始大量生產。 鑄造業尤其關注該項目背後高度整合的價值鏈。 Aerolloy計劃透過涵蓋鈦原料生產、精密鑄造、機械加工、檢驗和品質保證的端到端流程來製造零件。其目標是提供完全加工、可直接安裝的航空航天零件。</description>
-  </item>
-  <item>
-    <title>尤里卡公司(Eureka)在泰伊礦的五個新礦點採集了「高品位」鈦樣品</title>
-    <link>https://chou751029.github.io/titanium-surface-treatment/article.html?id=3d87557fa2798065a920d71053e7c4a5</link>
-    <guid isPermaLink="false">3d87557fa2798065a920d71053e7c4a5</guid>
-    <pubDate>Fri, 11 Sep 2026 00:00:00 +0800</pubDate>
-    <category>加拿大</category>
-    <category>鈦礦/海綿鈦</category>
-    <description>尤里卡金屬（CSE:ERKA）在其位於加拿大魁北克省的Tyee專案中發現了5個新的「高品位」鈦礦點。 2026年地表探勘計畫的檢驗結果顯示，最高含量達36.87%。鈦二氧化鈦（TiO₂ ）。九個樣品中二氧化鈦含量超過35% ，等級範圍為35.13%至36.87%。 研究結果擴大了已知鈦的地理分佈範圍。礦化作用除了先前勘探確定的主要區域外，野外勘探隊還發現了六個新的塊狀鈦鐵礦礦點，實驗室分析證實，其中五份回收樣本的二氧化鈦含量超過35% 。 9 個TiO₂含量超過 35% 的樣品也顯示出一致的釩含量，範圍為 0.26% 至 0.30% 的五氧化二釩 ( V₂O₅ )。 執行長丹尼馬修斯表示，結果…</description>
-  </item>
-  <item>
-    <title>通用電氣航空航太公司將收購大型精密鑄造零組件製造商CPP(Consolidated Precision Products)公司</title>
-    <link>https://chou751029.github.io/titanium-surface-treatment/article.html?id=3d77557fa2798089ac35f299076c4426</link>
-    <guid isPermaLink="false">3d77557fa2798089ac35f299076c4426</guid>
-    <pubDate>Thu, 10 Sep 2026 00:00:00 +0800</pubDate>
-    <category>鈦鑄造</category>
-    <description>GE Aerospace已同意從私人投資公司華平投資和伯克希爾合夥公司手中收購 Consolidated Precision Products (CPP)，後者是一家大型精密鑄件製造商。 CPP公司總部位於俄亥俄州克利夫蘭市，主要為商業航空航太和國防領域提供精密鑄件和子組件。該公司成立於1991年，是全球最大的熔模鑄造和精密砂型鑄造生產商之一。 CPP 使用高溫合金、鈦、鋁、鎂和鋼製造用於商用和軍用飛機、武器系統、公務機和支線噴射機、直升機和工業燃氣渦輪機的複雜鑄件。 該公司在全球20多個工廠擁有約6,600名員工。通用電氣航空航太公司一直是CPP的客戶，合作超過15年。 通用電氣航空航太公司…</description>
-  </item>
-  <item>
-    <title>從253克到201克：Samsung打造全球最輕摺疊機背後的工程技術</title>
-    <link>https://chou751029.github.io/titanium-surface-treatment/article.html?id=3d77557fa2798028be79d5148b627a5f</link>
-    <guid isPermaLink="false">3d77557fa2798028be79d5148b627a5f</guid>
-    <pubDate>Thu, 10 Sep 2026 00:00:00 +0800</pubDate>
-    <category>3D print</category>
-    <category>鈦合金</category>
-    <category>鈦材應用</category>
-    <category>手機應用</category>
-    <category>3C應用</category>
-    <category>鈦絲</category>
-    <description>歷經數代演進，三星持續提升螢幕層結構、超薄金屬精密加工，以及鉸鏈等摺疊裝置的核心技術。 Flex Titanium就是其中一個代表性的例子。 Galaxy Z Fold8與Galaxy Z Fold8 Ultra的螢幕皆採用Flex Titanium 技術，搭載專為摺疊螢幕結構所設計的鈦合金薄膜（Titanium Alloy Film）。 這層薄膜厚度僅有數十微米，約為人類頭髮寬度的三分之一。其材料與結構相互配合，即使在如此極致的厚度下依然維持優異效能。 而用於支撐顯示螢幕的金屬板，則面臨不同的挑戰。 部分金屬板經精密加工後，厚度約僅0.2毫米，最薄處更達0.15毫米。在這個厚度等級下，單純將…</description>
-  </item>
-  <item>
-    <title>蘋果發表新款 iPhone Duo，採用量產 3D 列印鉸鏈蓋</title>
-    <link>https://chou751029.github.io/titanium-surface-treatment/article.html?id=3d77557fa279806da571d0c249d541eb</link>
-    <guid isPermaLink="false">3d77557fa279806da571d0c249d541eb</guid>
-    <pubDate>Thu, 10 Sep 2026 00:00:00 +0800</pubDate>
-    <category>美國</category>
-    <category>3D print</category>
-    <category>鈦合金</category>
-    <category>手機應用</category>
-    <category>鈦金屬塗層</category>
-    <description>蘋果公司於9月9日發布了iPhone Duo，這是其首款可折疊iPhone，展開後也是該公司迄今為止最薄的iPhone。這款設備配備一塊7.6英寸的內屏，採用奈米紋理表面處理，專為遊戲、多任務處理和視頻播放而設計；外屏尺寸為5.4英寸，在折疊狀態下可覆蓋iPhone 18 Pro屏幕面積的90%。兩塊螢幕的縱橫比相同，因此內容可以在兩塊螢幕之間無縫縮放，無需裁剪。蘋果為這款手機配備了A20 Pro晶片、客製化的均熱板以及分別位於機身兩部分的雙電池架構。 如果沒有鉸鏈，所有這些折疊功能都無法實現，這也引出了蘋果在製造過程中面臨的挑戰。機身外殼採用 5 級鈦金屬，並經過鏡面拋光處理；鉸鏈蓋本身則採…</description>
-  </item>
-  <item>
-    <title>三井礦業冶煉株式會社已開始銷售一種利用其稀有金屬溶液材料系列「iconos」的金屬材料滲碳降解抑制塗層</title>
-    <link>https://chou751029.github.io/titanium-surface-treatment/article.html?id=3d57557fa2798010bf91e13807e99b0c</link>
-    <guid isPermaLink="false">3d57557fa2798010bf91e13807e99b0c</guid>
-    <pubDate>Tue, 08 Sep 2026 00:00:00 +0800</pubDate>
-    <category>日本</category>
-    <category>稀有金屬溶液</category>
-    <description>關於採用 iconos(TM) 技術的滲碳降解抑制塗層的銷售啟動 有助於延長組件壽命並降低維護成本。 我們很高興地宣布，我們已開始銷售一種用於金屬材料的滲碳劣化抑制塗層，該塗層採用了我們的稀有金屬溶液材料系列「iconos(TM)」。 2024 年 3 月 28 日發布的《關於開發新型稀有金屬溶液材料系列“iconos(TM)”》文件（https://www.mitsui-kinzoku.com/LinkClick.aspx?fileticket=gAecGFnkZYA%3d&amp;tabid=199&amp;mid=8?fileticket=gAecGFnkZYA%3d&amp;tabid=199&amp;mid=826…</description>
   </item>
 </channel>
 </rss>

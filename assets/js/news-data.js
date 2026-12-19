@@ -4,6 +4,526 @@
 //   python3 scripts/sync_notion.py
 window.NEWS_DATA = [
   {
+    "id": "43b7557fa279810cb883cf52b0e2e5a0",
+    "title": "Ni-P/WS₂複合化學鍍層提升耐蝕及耐磨性能",
+    "date": "2026-12-19",
+    "region": "",
+    "tags": [
+      "化學鍍鎳",
+      "coating",
+      "工業應用",
+      "海洋",
+      "電化學"
+    ],
+    "image": "",
+    "sourceUrl": "https://bioengineer.org/electroless-nickel-coating-with-tungsten-disulfide-boosts-metal-wear-and-corrosion-resistance/",
+    "summary": "研究以高磷化學鎳磷(Ni-P)鍍層共沉積二硫化鎢(WS₂)固態潤滑粒子，探討兼顧腐蝕防護及摩擦性能的複合鍍層。\n\n技術與試驗\n\n研究以Q235A鋼材為基材，調整化學鍍浴中WS₂粒子濃度，比較鍍層厚度、微結構、硬度、電化學腐蝕性及滑動磨耗表現。\n\n2g/L組的粒子分布與結構緻密性較佳，並呈現最高電荷轉移阻抗；4g/L組則在極化測試中呈現最低腐蝕電流密度。\n\n產業意義\n\n可望提供耐蝕與低摩擦需求並存之工業零組件材料設計方向。提高粒子含量可能伴隨硬度下降、表面粗糙度提高及粒子團聚，應綜合各項性能最佳化。\n\n日期與資料限制\n\n新聞發布：2026-11-25。數據為特定實驗條件，非量產件性能保證。研究團隊所屬國家尚未核實。\n\n資料來源\n\n原始新聞或公告\n\n來源管道：Google快訊，2026年11–12月彙整。",
+    "content": [
+      {
+        "type": "p",
+        "text": "研究以高磷化學鎳磷(Ni-P)鍍層共沉積二硫化鎢(WS₂)固態潤滑粒子，探討兼顧腐蝕防護及摩擦性能的複合鍍層。"
+      },
+      {
+        "type": "h",
+        "text": "技術與試驗"
+      },
+      {
+        "type": "p",
+        "text": "研究以Q235A鋼材為基材，調整化學鍍浴中WS₂粒子濃度，比較鍍層厚度、微結構、硬度、電化學腐蝕性及滑動磨耗表現。"
+      },
+      {
+        "type": "p",
+        "text": "2g/L組的粒子分布與結構緻密性較佳，並呈現最高電荷轉移阻抗；4g/L組則在極化測試中呈現最低腐蝕電流密度。"
+      },
+      {
+        "type": "h",
+        "text": "產業意義"
+      },
+      {
+        "type": "p",
+        "text": "可望提供耐蝕與低摩擦需求並存之工業零組件材料設計方向。提高粒子含量可能伴隨硬度下降、表面粗糙度提高及粒子團聚，應綜合各項性能最佳化。"
+      },
+      {
+        "type": "h",
+        "text": "日期與資料限制"
+      },
+      {
+        "type": "p",
+        "text": "新聞發布：2026-11-25。數據為特定實驗條件，非量產件性能保證。研究團隊所屬國家尚未核實。"
+      },
+      {
+        "type": "h",
+        "text": "資料來源"
+      },
+      {
+        "type": "bulleted_list_item",
+        "text": "原始新聞或公告"
+      },
+      {
+        "type": "bulleted_list_item",
+        "text": "來源管道：Google快訊，2026年11–12月彙整。"
+      }
+    ]
+  },
+  {
+    "id": "43b7557fa279811aadf6e699129eba8a",
+    "title": "Taesung取得SOCAMM載板填孔鍍銅設備首張訂單",
+    "date": "2026-12-19",
+    "region": "韓國",
+    "tags": [
+      "電鍍",
+      "PCB",
+      "半導體",
+      "電化學"
+    ],
+    "image": "",
+    "sourceUrl": "https://www.thelec.net/news/articleView.html?idxno=16406",
+    "summary": "韓國濕製程設備廠Taesung首度取得Simmtech的SOCAMM載板填孔鍍銅設備訂單，從表面處理前後段設備延伸至精密電鍍設備。\n\n技術與訂單內容\n\n填孔鍍銅(Via-fill Copper Plating)用於將銅填入載板微孔，建立不同導電層之間的電性連接。SOCAMM(Small Outline Compression Attached Memory Module)為高密度記憶體模組應用。\n\n產業意義\n\nAI伺服器與高效能記憶體需求帶動高密度載板製造，精密微孔填銅及濕製程整合為值得追蹤的技術方向。\n\n日期與資料限制\n\n公司於2026-12-11宣布訂單；不代表設備已交付或完成量產驗證。尚未揭露鍍液組成、填孔深寬比及良率。\n\n資料來源\n\n原始新聞或公告\n\n來源管道：Google快訊，2026年11–12月彙整。",
+    "content": [
+      {
+        "type": "p",
+        "text": "韓國濕製程設備廠Taesung首度取得Simmtech的SOCAMM載板填孔鍍銅設備訂單，從表面處理前後段設備延伸至精密電鍍設備。"
+      },
+      {
+        "type": "h",
+        "text": "技術與訂單內容"
+      },
+      {
+        "type": "p",
+        "text": "填孔鍍銅(Via-fill Copper Plating)用於將銅填入載板微孔，建立不同導電層之間的電性連接。SOCAMM(Small Outline Compression Attached Memory Module)為高密度記憶體模組應用。"
+      },
+      {
+        "type": "h",
+        "text": "產業意義"
+      },
+      {
+        "type": "p",
+        "text": "AI伺服器與高效能記憶體需求帶動高密度載板製造，精密微孔填銅及濕製程整合為值得追蹤的技術方向。"
+      },
+      {
+        "type": "h",
+        "text": "日期與資料限制"
+      },
+      {
+        "type": "p",
+        "text": "公司於2026-12-11宣布訂單；不代表設備已交付或完成量產驗證。尚未揭露鍍液組成、填孔深寬比及良率。"
+      },
+      {
+        "type": "h",
+        "text": "資料來源"
+      },
+      {
+        "type": "bulleted_list_item",
+        "text": "原始新聞或公告"
+      },
+      {
+        "type": "bulleted_list_item",
+        "text": "來源管道：Google快訊，2026年11–12月彙整。"
+      }
+    ]
+  },
+  {
+    "id": "43b7557fa279812b89c0c71ef27c3a66",
+    "title": "雷射衝擊強化提升Cronidur 30鋼材表面硬度",
+    "date": "2026-12-19",
+    "region": "",
+    "tags": [
+      "雷射",
+      "工業應用"
+    ],
+    "image": "",
+    "sourceUrl": "https://bioengineer.org/laser-shock-peening-strengthens-cronidur-30-steel-while-refining-surface-microstructure/",
+    "summary": "研究利用雷射衝擊強化(Laser Shock Peening, LSP)改質高氮鋼Cronidur 30近表面微結構，提高表面硬度及殘留壓縮應力。\n\n技術與試驗\n\n4J條件下，最大殘留壓縮應力約-632MPa、抗拉強度提高16.65%，但同時出現延展性降低及表面粗糙度上升。\n\n產業意義\n\n具高負載軸承、高強度精密工業零組件表面強化之應用潛力。實際應用應考量疲勞性能、表面粗糙度要求與後續精加工。\n\n日期與資料限制\n\n新聞發布：2026-11-27。數據來自受控實驗，不等同於量產或實際使用壽命驗證。研究團隊所屬國家尚未核實。\n\n資料來源\n\n原始新聞或公告\n\n來源管道：Google快訊，2026年11–12月彙整。",
+    "content": [
+      {
+        "type": "p",
+        "text": "研究利用雷射衝擊強化(Laser Shock Peening, LSP)改質高氮鋼Cronidur 30近表面微結構，提高表面硬度及殘留壓縮應力。"
+      },
+      {
+        "type": "h",
+        "text": "技術與試驗"
+      },
+      {
+        "type": "p",
+        "text": "4J條件下，最大殘留壓縮應力約-632MPa、抗拉強度提高16.65%，但同時出現延展性降低及表面粗糙度上升。"
+      },
+      {
+        "type": "h",
+        "text": "產業意義"
+      },
+      {
+        "type": "p",
+        "text": "具高負載軸承、高強度精密工業零組件表面強化之應用潛力。實際應用應考量疲勞性能、表面粗糙度要求與後續精加工。"
+      },
+      {
+        "type": "h",
+        "text": "日期與資料限制"
+      },
+      {
+        "type": "p",
+        "text": "新聞發布：2026-11-27。數據來自受控實驗，不等同於量產或實際使用壽命驗證。研究團隊所屬國家尚未核實。"
+      },
+      {
+        "type": "h",
+        "text": "資料來源"
+      },
+      {
+        "type": "bulleted_list_item",
+        "text": "原始新聞或公告"
+      },
+      {
+        "type": "bulleted_list_item",
+        "text": "來源管道：Google快訊，2026年11–12月彙整。"
+      }
+    ]
+  },
+  {
+    "id": "43b7557fa279815ca901d3fbfe66871a",
+    "title": "AlTiSiN鍍層改善積層製造鈦合金高溫潛變性能",
+    "date": "2026-12-19",
+    "region": "",
+    "tags": [
+      "真空鍍",
+      "coating",
+      "航太產業",
+      "工業應用",
+      "薄膜塗層",
+      "陶瓷塗層"
+    ],
+    "image": "",
+    "sourceUrl": "https://bioengineer.org/altisin-coating-reduces-high-temperature-creep-rates-in-3d-printed-titanium-alloy/",
+    "summary": "研究在雷射粉床熔融(LPBF)製造的Ti-6Al-4V鈦合金表面沉積AlTiSiN陶瓷薄膜，評估其高溫潛變行為。\n\n技術與試驗\n\n產業意義\n\n對積層製造鈦合金的高溫航太零組件應用具有研究價值，可持續追蹤陶瓷鍍層與基材介面的長期穩定性。\n\n日期與資料限制\n\n新聞發布：2026-11-21。最低潛變速率改善並不等同於所有測試條件下的破裂壽命均提升；尚未證實具備量產資格或實際航太服役性能。研究團隊所屬國家尚未核實。\n\n資料來源\n\n原始新聞或公告\n\n來源管道：Google快訊，2026年11–12月彙整。",
+    "content": [
+      {
+        "type": "p",
+        "text": "研究在雷射粉床熔融(LPBF)製造的Ti-6Al-4V鈦合金表面沉積AlTiSiN陶瓷薄膜，評估其高溫潛變行為。"
+      },
+      {
+        "type": "h",
+        "text": "技術與試驗"
+      },
+      {
+        "type": "h",
+        "text": "產業意義"
+      },
+      {
+        "type": "p",
+        "text": "對積層製造鈦合金的高溫航太零組件應用具有研究價值，可持續追蹤陶瓷鍍層與基材介面的長期穩定性。"
+      },
+      {
+        "type": "h",
+        "text": "日期與資料限制"
+      },
+      {
+        "type": "p",
+        "text": "新聞發布：2026-11-21。最低潛變速率改善並不等同於所有測試條件下的破裂壽命均提升；尚未證實具備量產資格或實際航太服役性能。研究團隊所屬國家尚未核實。"
+      },
+      {
+        "type": "h",
+        "text": "資料來源"
+      },
+      {
+        "type": "bulleted_list_item",
+        "text": "原始新聞或公告"
+      },
+      {
+        "type": "bulleted_list_item",
+        "text": "來源管道：Google快訊，2026年11–12月彙整。"
+      }
+    ]
+  },
+  {
+    "id": "43b7557fa279817db8a3d118e28d4bfc",
+    "title": "Talica收購Apex Anodizing，強化精密表面處理與航太服務能力",
+    "date": "2026-12-19",
+    "region": "美國",
+    "tags": [
+      "電鍍",
+      "化學鍍鎳",
+      "鈍化技術",
+      "coating",
+      "航太產業",
+      "醫療產業",
+      "工業應用",
+      "整體產業"
+    ],
+    "image": "",
+    "sourceUrl": "https://www.businesswire.com/news/home/20261202888074/en/Talica-Expands-Aerospace-and-Defense-Capabilities-and-Western-U.S.-Presence-with-Acquisition-of-Apex-Anodizing-Metal-Finishing",
+    "summary": "美國Talica宣布收購Apex Anodizing & Metal Finishing，擴大美國西部精密表面處理服務及高可靠度工業零組件特殊製程能力。\n\n廠商與整合內容\n\nApex於俄勒岡州Portland及內華達州Sparks設有據點，具Nadcap化學製程及AQS相關認證。\n\n主要技術：\n\n陽極處理、硬質陽極處理及鉻酸鹽化成處理。\n\n鍍鋅、化學鍍鎳及鈍化。\n\n粉體塗裝、液體塗裝及噴砂。\n\n精密遮蔽與雷射標記。\n\n產業意義\n\n此案反映高階表面處理服務商藉由併購整合特殊製程、品質認證及區域服務據點，強化航太、醫療器材及其他高可靠度零組件供應能力。\n\n日期與資料限制\n\n公告日期：2026-12-02。公告未揭露交易金額與新增製程性能數據；並非新鍍液或鍍層技術發表。\n\n資料來源\n\n原始新聞或公告\n\n來源管道：Google快訊，2026年11–12月彙整。",
+    "content": [
+      {
+        "type": "p",
+        "text": "美國Talica宣布收購Apex Anodizing & Metal Finishing，擴大美國西部精密表面處理服務及高可靠度工業零組件特殊製程能力。"
+      },
+      {
+        "type": "h",
+        "text": "廠商與整合內容"
+      },
+      {
+        "type": "p",
+        "text": "Apex於俄勒岡州Portland及內華達州Sparks設有據點，具Nadcap化學製程及AQS相關認證。"
+      },
+      {
+        "type": "p",
+        "text": "主要技術："
+      },
+      {
+        "type": "bulleted_list_item",
+        "text": "陽極處理、硬質陽極處理及鉻酸鹽化成處理。"
+      },
+      {
+        "type": "bulleted_list_item",
+        "text": "鍍鋅、化學鍍鎳及鈍化。"
+      },
+      {
+        "type": "bulleted_list_item",
+        "text": "粉體塗裝、液體塗裝及噴砂。"
+      },
+      {
+        "type": "bulleted_list_item",
+        "text": "精密遮蔽與雷射標記。"
+      },
+      {
+        "type": "h",
+        "text": "產業意義"
+      },
+      {
+        "type": "p",
+        "text": "此案反映高階表面處理服務商藉由併購整合特殊製程、品質認證及區域服務據點，強化航太、醫療器材及其他高可靠度零組件供應能力。"
+      },
+      {
+        "type": "h",
+        "text": "日期與資料限制"
+      },
+      {
+        "type": "p",
+        "text": "公告日期：2026-12-02。公告未揭露交易金額與新增製程性能數據；並非新鍍液或鍍層技術發表。"
+      },
+      {
+        "type": "h",
+        "text": "資料來源"
+      },
+      {
+        "type": "bulleted_list_item",
+        "text": "原始新聞或公告"
+      },
+      {
+        "type": "bulleted_list_item",
+        "text": "來源管道：Google快訊，2026年11–12月彙整。"
+      }
+    ]
+  },
+  {
+    "id": "43b7557fa27981918211fff44bc67455",
+    "title": "Pratt & Whitney投資1,250萬美元建置波蘭航太電鍍產線",
+    "date": "2026-12-19",
+    "region": "歐洲",
+    "tags": [
+      "電鍍",
+      "航太產業",
+      "整體產業"
+    ],
+    "image": "",
+    "sourceUrl": "https://www.rtx.com/news/news-center/2026/11/27/rtxs-pratt-whitney-expands-aerospace-manufacturing-capabilities-in-kalisz",
+    "summary": "Pratt & Whitney於波蘭Kalisz工廠啟用新電鍍設施，投資金額為1,250萬美元，強化航太引擎精密零組件之表面處理與防蝕製程能力。\n\n產線與計畫\n\n新設施於波蘭Kalisz廠建置，服務航太引擎精密部件之電鍍需求。計畫亦獲波蘭GEKON環境創新計畫支持，並有學研機構參與相關研發。\n\n產業意義\n\n國際航太零組件製造商持續強化高可靠度特殊製程的供應能力。對台灣相關業者而言，航太特殊製程認證、精密電鍍品質管理及環境友善製程值得持續關注。\n\n日期與資料限制\n\n新設施啟用：2026-11-27。實際廠址為波蘭，資料庫國家欄以既有「歐洲」分類。現有報導未公開完整鍍液配方、產能或良率數據。\n\n資料來源\n\n原始新聞或公告\n\n補充來源\n\n來源管道：Google快訊，2026年11–12月彙整。",
+    "content": [
+      {
+        "type": "p",
+        "text": "Pratt & Whitney於波蘭Kalisz工廠啟用新電鍍設施，投資金額為1,250萬美元，強化航太引擎精密零組件之表面處理與防蝕製程能力。"
+      },
+      {
+        "type": "h",
+        "text": "產線與計畫"
+      },
+      {
+        "type": "p",
+        "text": "新設施於波蘭Kalisz廠建置，服務航太引擎精密部件之電鍍需求。計畫亦獲波蘭GEKON環境創新計畫支持，並有學研機構參與相關研發。"
+      },
+      {
+        "type": "h",
+        "text": "產業意義"
+      },
+      {
+        "type": "p",
+        "text": "國際航太零組件製造商持續強化高可靠度特殊製程的供應能力。對台灣相關業者而言，航太特殊製程認證、精密電鍍品質管理及環境友善製程值得持續關注。"
+      },
+      {
+        "type": "h",
+        "text": "日期與資料限制"
+      },
+      {
+        "type": "p",
+        "text": "新設施啟用：2026-11-27。實際廠址為波蘭，資料庫國家欄以既有「歐洲」分類。現有報導未公開完整鍍液配方、產能或良率數據。"
+      },
+      {
+        "type": "h",
+        "text": "資料來源"
+      },
+      {
+        "type": "bulleted_list_item",
+        "text": "原始新聞或公告"
+      },
+      {
+        "type": "bulleted_list_item",
+        "text": "補充來源"
+      },
+      {
+        "type": "bulleted_list_item",
+        "text": "來源管道：Google快訊，2026年11–12月彙整。"
+      }
+    ]
+  },
+  {
+    "id": "43b7557fa27981bfb399d06418eb002e",
+    "title": "明志科大開發氧化石墨烯海綿，同步去除電鍍廢水重金屬及有機污染物",
+    "date": "2026-12-19",
+    "region": "台灣",
+    "tags": [
+      "廢水處理",
+      "奈米技術與表面處理",
+      "工業應用",
+      "環保",
+      "電化學"
+    ],
+    "image": "",
+    "sourceUrl": "https://www.graphene-info.com/graphene-oxide-sponge-captures-heavy-metals-and-breaks-down-organic-pollutants",
+    "summary": "明志科技大學與國內外團隊共同開發具重金屬吸附及有機污染物降解雙重功能的氧化石墨烯海綿，並以實際電鍍廢水驗證。\n\n技術原理\n\n研究以三聚氰胺海綿為多孔基材，覆以氧化石墨烯(Graphene Oxide, GO)，並導入乙二胺(EDA)官能基。胺基可與多種金屬離子形成錯合物；捕獲的金屬(尤其是銅)可促進活性氧物種形成，進一步降解有機污染物。\n\n技術成果\n\n在實驗染料溶液中，載銅海綿的亞甲基藍降解率達94%。\n\n可結合銅、鎳、鋅、鉛等金屬離子。\n\n實際電鍍廢水試驗顯示可去除有害金屬並降低化學需氧量(COD)。\n\n產業意義\n\n可望整合電鍍廢水的重金屬及有機污染物處理，降低多段處理流程的複雜度。後續應評估吸附容量、材料再生、長期穩定性與處理成本。\n\n日期與資料限制\n\n新聞發布：2026-12-08。94%為特定實驗染料溶液的降解率，並非實際電鍍廢水所有污染物皆有94%去除率。\n\n資料來源\n\n原始新聞或公告\n\n來源管道：Google快訊，2026年11–12月彙整。",
+    "content": [
+      {
+        "type": "p",
+        "text": "明志科技大學與國內外團隊共同開發具重金屬吸附及有機污染物降解雙重功能的氧化石墨烯海綿，並以實際電鍍廢水驗證。"
+      },
+      {
+        "type": "h",
+        "text": "技術原理"
+      },
+      {
+        "type": "p",
+        "text": "研究以三聚氰胺海綿為多孔基材，覆以氧化石墨烯(Graphene Oxide, GO)，並導入乙二胺(EDA)官能基。胺基可與多種金屬離子形成錯合物；捕獲的金屬(尤其是銅)可促進活性氧物種形成，進一步降解有機污染物。"
+      },
+      {
+        "type": "h",
+        "text": "技術成果"
+      },
+      {
+        "type": "bulleted_list_item",
+        "text": "在實驗染料溶液中，載銅海綿的亞甲基藍降解率達94%。"
+      },
+      {
+        "type": "bulleted_list_item",
+        "text": "可結合銅、鎳、鋅、鉛等金屬離子。"
+      },
+      {
+        "type": "bulleted_list_item",
+        "text": "實際電鍍廢水試驗顯示可去除有害金屬並降低化學需氧量(COD)。"
+      },
+      {
+        "type": "h",
+        "text": "產業意義"
+      },
+      {
+        "type": "p",
+        "text": "可望整合電鍍廢水的重金屬及有機污染物處理，降低多段處理流程的複雜度。後續應評估吸附容量、材料再生、長期穩定性與處理成本。"
+      },
+      {
+        "type": "h",
+        "text": "日期與資料限制"
+      },
+      {
+        "type": "p",
+        "text": "新聞發布：2026-12-08。94%為特定實驗染料溶液的降解率，並非實際電鍍廢水所有污染物皆有94%去除率。"
+      },
+      {
+        "type": "h",
+        "text": "資料來源"
+      },
+      {
+        "type": "bulleted_list_item",
+        "text": "原始新聞或公告"
+      },
+      {
+        "type": "bulleted_list_item",
+        "text": "來源管道：Google快訊，2026年11–12月彙整。"
+      }
+    ]
+  },
+  {
+    "id": "43b7557fa27981c4ae9bd5ef23b0ad43",
+    "title": "NEX Advanced Materials開發無膠式低介電FCCL金屬化製程",
+    "date": "2026-12-19",
+    "region": "韓國",
+    "tags": [
+      "真空鍍",
+      "電鍍",
+      "低介電常數",
+      "PCB",
+      "電子零組件",
+      "汽車業/電動車",
+      "薄膜塗層"
+    ],
+    "image": "",
+    "sourceUrl": "https://magazine.hankyung.com/job-joy/article/202611247986d",
+    "summary": "韓國NEX Advanced Materials以離子束表面改質、真空濺鍍及電鍍整合技術，在低介電高分子薄膜表面直接形成銅層，開發無膠式軟性銅箔基板(FCCL)。\n\n技術與製程\n\n以PPS、MPI、LCP等低介電高分子薄膜為基材。\n\n透過離子束進行表面改質，改善金屬與薄膜的介面附著。\n\n真空濺鍍形成奈米級介面層及銅種子層。\n\n透過電鍍增厚至所需銅層厚度。\n\n公司規劃結合捲對捲(Roll-to-Roll, R2R)製程，朝大面積連續製造發展。\n\n產業意義\n\n低介電FCCL可望支援AI伺服器、5G/6G通訊、車用電子及高頻訊號傳輸需求。直接金屬化整合技術值得作為真空鍍與濕式電鍍跨製程整合案例追蹤。\n\n日期與資料限制\n\n新聞發布：2026-11-24。相關技術仍在製程開發、樣品評估及概念驗證，未確認正式量產規模、介面剝離強度或高頻損耗數據。\n\n資料來源\n\n原始新聞或公告\n\n來源管道：Google快訊，2026年11–12月彙整。",
+    "content": [
+      {
+        "type": "p",
+        "text": "韓國NEX Advanced Materials以離子束表面改質、真空濺鍍及電鍍整合技術，在低介電高分子薄膜表面直接形成銅層，開發無膠式軟性銅箔基板(FCCL)。"
+      },
+      {
+        "type": "h",
+        "text": "技術與製程"
+      },
+      {
+        "type": "numbered_list_item",
+        "text": "以PPS、MPI、LCP等低介電高分子薄膜為基材。"
+      },
+      {
+        "type": "numbered_list_item",
+        "text": "透過離子束進行表面改質，改善金屬與薄膜的介面附著。"
+      },
+      {
+        "type": "numbered_list_item",
+        "text": "真空濺鍍形成奈米級介面層及銅種子層。"
+      },
+      {
+        "type": "numbered_list_item",
+        "text": "透過電鍍增厚至所需銅層厚度。"
+      },
+      {
+        "type": "p",
+        "text": "公司規劃結合捲對捲(Roll-to-Roll, R2R)製程，朝大面積連續製造發展。"
+      },
+      {
+        "type": "h",
+        "text": "產業意義"
+      },
+      {
+        "type": "p",
+        "text": "低介電FCCL可望支援AI伺服器、5G/6G通訊、車用電子及高頻訊號傳輸需求。直接金屬化整合技術值得作為真空鍍與濕式電鍍跨製程整合案例追蹤。"
+      },
+      {
+        "type": "h",
+        "text": "日期與資料限制"
+      },
+      {
+        "type": "p",
+        "text": "新聞發布：2026-11-24。相關技術仍在製程開發、樣品評估及概念驗證，未確認正式量產規模、介面剝離強度或高頻損耗數據。"
+      },
+      {
+        "type": "h",
+        "text": "資料來源"
+      },
+      {
+        "type": "bulleted_list_item",
+        "text": "原始新聞或公告"
+      },
+      {
+        "type": "bulleted_list_item",
+        "text": "來源管道：Google快訊，2026年11–12月彙整。"
+      }
+    ]
+  },
+  {
     "id": "4317557fa27981109ad0c3f3841240af",
     "title": "HANTENCNC SEAGULL3：500W 氣冷式脈衝雷射清洗設備",
     "date": "2026-12-09",
