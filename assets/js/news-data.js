@@ -139,7 +139,7 @@ window.NEWS_DATA = [
       "雷射",
       "工業應用"
     ],
-    "image": "assets/images/synced/43b7557fa279812b89c0c71ef27c3a66.jpg",
+    "image": "",
     "sourceUrl": "https://bioengineer.org/laser-shock-peening-strengthens-cronidur-30-steel-while-refining-surface-microstructure/",
     "summary": "圖片原始來源\n\n研究利用雷射衝擊強化(Laser Shock Peening, LSP)改質高氮鋼Cronidur 30近表面微結構，提高表面硬度及殘留壓縮應力。\n\n技術與試驗\n\n4J條件下，最大殘留壓縮應力約-632MPa、抗拉強度提高16.65%，但同時出現延展性降低及表面粗糙度上升。\n\n產業意義\n\n具高負載軸承、高強度精密工業零組件表面強化之應用潛力。實際應用應考量疲勞性能、表面粗糙度要求與後續精加工。\n\n日期與資料限制\n\n新聞發布：2026-11-27。數據來自受控實驗，不等同於量產或實際使用壽命驗證。研究團隊所屬國家尚未核實。\n\n資料來源\n\n原始新聞或公告\n\n來源管道：Google快訊，2026年11–12月彙整。",
     "content": [
@@ -202,7 +202,7 @@ window.NEWS_DATA = [
       "薄膜塗層",
       "陶瓷塗層"
     ],
-    "image": "assets/images/synced/43b7557fa279815ca901d3fbfe66871a.png",
+    "image": "",
     "sourceUrl": "https://bioengineer.org/altisin-coating-reduces-high-temperature-creep-rates-in-3d-printed-titanium-alloy/",
     "summary": "圖片原始來源\n\n研究在雷射粉床熔融(LPBF)製造的Ti-6Al-4V鈦合金表面沉積AlTiSiN陶瓷薄膜，評估其高溫潛變行為。\n\n技術與試驗\n\n產業意義\n\n對積層製造鈦合金的高溫航太零組件應用具有研究價值，可持續追蹤陶瓷鍍層與基材介面的長期穩定性。\n\n日期與資料限制\n\n新聞發布：2026-11-21。最低潛變速率改善並不等同於所有測試條件下的破裂壽命均提升；尚未證實具備量產資格或實際航太服役性能。研究團隊所屬國家尚未核實。\n\n資料來源\n\n原始新聞或公告\n\n來源管道：Google快訊，2026年11–12月彙整。",
     "content": [
