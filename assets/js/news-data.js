@@ -202,7 +202,7 @@ window.NEWS_DATA = [
       "薄膜塗層",
       "陶瓷塗層"
     ],
-    "image": "assets/images/synced/43b7557fa279815ca901d3fbfe66871a.png",
+    "image": "",
     "sourceUrl": "https://bioengineer.org/altisin-coating-reduces-high-temperature-creep-rates-in-3d-printed-titanium-alloy/",
     "summary": "圖片原始來源\n\n研究在雷射粉床熔融(LPBF)製造的Ti-6Al-4V鈦合金表面沉積AlTiSiN陶瓷薄膜，評估其高溫潛變行為。\n\n技術與試驗\n\n產業意義\n\n對積層製造鈦合金的高溫航太零組件應用具有研究價值，可持續追蹤陶瓷鍍層與基材介面的長期穩定性。\n\n日期與資料限制\n\n新聞發布：2026-11-21。最低潛變速率改善並不等同於所有測試條件下的破裂壽命均提升；尚未證實具備量產資格或實際航太服役性能。研究團隊所屬國家尚未核實。\n\n資料來源\n\n原始新聞或公告\n\n來源管道：Google快訊，2026年11–12月彙整。",
     "content": [
